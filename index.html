@@ -1,0 +1,1098 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth bg-black text-white antialiased">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Anomaly Photography NYC — Architectural, Luxury &amp; Editorial Visuals</title>
+  <meta name="description" content="Anomaly Photography NYC. Architectural, luxury, and editorial photography in New York City. Holiday sessions $35. 10 for 10: ten minutes, ten edited photos, $10. Book on Booksy or write hello@anomalynyc.me." />
+  <meta name="author" content="Anomaly Photography NYC" />
+  <meta name="theme-color" content="#000000" />
+  <link rel="canonical" href="https://anomalynyc.me/" />
+
+  <meta property="og:title" content="Anomaly Photography NYC" />
+  <meta property="og:description" content="Architectural, luxury, and editorial photography in New York City. Book a session or write hello@anomalynyc.me." />
+  <meta property="og:type" content="website" />
+  <meta property="og:locale" content="en_US" />
+  <meta property="og:site_name" content="Anomaly Photography NYC" />
+  <meta property="og:url" content="https://anomalynyc.me/" />
+  <meta property="og:image" content="https://anomalynyc.me/img/og.jpg" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Anomaly Photography NYC" />
+  <meta name="twitter:description" content="Architectural, luxury, and editorial photography in New York City." />
+  <meta name="twitter:image" content="https://anomalynyc.me/img/og.jpg" />
+  <link rel="icon" type="image/svg+xml" href="favicon.svg" />
+  <link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png" />
+  <link rel="apple-touch-icon" href="apple-touch-icon.png" />
+  <link rel="stylesheet" href="tailwind.css" />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": ["LocalBusiness", "ProfessionalService"],
+    "name": "Anomaly Photography NYC",
+    "url": "https://anomalynyc.me/",
+    "email": "hello@anomalynyc.me",
+    "image": "https://anomalynyc.me/img/og.jpg",
+    "description": "Architectural, luxury, and editorial photography in New York City.",
+    "areaServed": {
+      "@type": "City",
+      "name": "New York"
+    },
+    "address": {
+      "@type": "PostalAddress",
+      "addressLocality": "New York",
+      "addressRegion": "NY",
+      "addressCountry": "US"
+    },
+    "priceRange": "$10+",
+    "sameAs": [
+      "https://instagram.com/anomalyphotography.nyc",
+      "https://anomalyphotography.booksy.com/a/"
+    ]
+  }
+  </script>
+
+
+  <!-- Editorial & Modern Sans Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Inter:wght@200;300;400;500;600&family=Space+Mono:wght@400&display=swap" rel="stylesheet" />
+
+
+  <style>
+    /* ==========================================================================
+       ANOMALY PHOTOGRAPHY NYC — IRIDESCENT MONOCHROME DESIGN SYSTEM
+       ========================================================================== */
+    :root {
+      --bg-obsidian: #000000;
+      --iridescent-gradient: linear-gradient(
+        125deg,
+        rgba(255, 255, 255, 0.95) 0%,
+        rgba(205, 212, 224, 0.72) 25%,
+        rgba(255, 255, 255, 1) 50%,
+        rgba(175, 185, 200, 0.65) 75%,
+        rgba(255, 255, 255, 0.92) 100%
+      );
+      --iridescent-border: linear-gradient(
+        135deg,
+        rgba(255, 255, 255, 0.35),
+        rgba(180, 192, 210, 0.14),
+        rgba(255, 255, 255, 0.45),
+        rgba(130, 140, 155, 0.1)
+      );
+    }
+
+    body {
+      background-color: #000000;
+      color: #ffffff;
+      overflow-x: hidden;
+    }
+
+    /* Subtle Pearlescent Silver-White Shimmer on Hero Typography */
+    .iridescent-text {
+      background: linear-gradient(
+        110deg,
+        #ffffff 15%,
+        #b8c1cf 32%,
+        #ffffff 48%,
+        #9aa5b6 66%,
+        #ffffff 85%
+      );
+      background-size: 240% auto;
+      -webkit-background-clip: text;
+      background-clip: text;
+      -webkit-text-fill-color: transparent;
+      animation: mercuryShimmer 9s ease-in-out infinite;
+    }
+
+    @keyframes mercuryShimmer {
+      0%, 100% {
+        background-position: 0% 50%;
+      }
+      50% {
+        background-position: 100% 50%;
+      }
+    }
+
+    /* Iridescent 1px Hairline Border Frame */
+    .iridescent-frame {
+      position: relative;
+      background: #050507;
+      border: 1px solid rgba(255, 255, 255, 0.12);
+      transition: border-color 0.45s cubic-bezier(0.16, 1, 0.3, 1),
+                  box-shadow 0.45s cubic-bezier(0.16, 1, 0.3, 1),
+                  transform 0.45s cubic-bezier(0.16, 1, 0.3, 1);
+    }
+
+    .iridescent-frame::before {
+      content: "";
+      position: absolute;
+      inset: -1px;
+      border-radius: inherit;
+      padding: 1px;
+      background: linear-gradient(
+        130deg,
+        rgba(255, 255, 255, 0.55),
+        rgba(170, 185, 205, 0.15) 35%,
+        rgba(255, 255, 255, 0.65) 65%,
+        rgba(140, 150, 168, 0.12)
+      );
+      -webkit-mask: linear-gradient(#fff 0 0) content-box, linear-gradient(#fff 0 0);
+      -webkit-mask-composite: xor;
+      mask-composite: exclude;
+      opacity: 0.25;
+      pointer-events: none;
+      transition: opacity 0.45s ease;
+    }
+
+    .iridescent-frame:hover {
+      box-shadow: 0 0 32px -6px rgba(215, 225, 240, 0.22);
+    }
+
+    .iridescent-frame:hover::before {
+      opacity: 0.95;
+    }
+
+    /* Liquid Mercury CTA Button */
+    .btn-mercury {
+      position: relative;
+      background: linear-gradient(145deg, #0b0b0e, #020203);
+      border: 1px solid rgba(255, 255, 255, 0.28);
+      overflow: hidden;
+      transition: all 0.4s cubic-bezier(0.16, 1, 0.3, 1);
+    }
+
+    .btn-mercury::after {
+      content: "";
+      position: absolute;
+      top: -50%;
+      left: -60%;
+      width: 45%;
+      height: 200%;
+      background: linear-gradient(
+        90deg,
+        transparent,
+        rgba(255, 255, 255, 0.22),
+        transparent
+      );
+      transform: rotate(25deg);
+      transition: left 0.65s ease;
+      pointer-events: none;
+    }
+
+    .btn-mercury:hover {
+      border-color: rgba(255, 255, 255, 0.85);
+      box-shadow: 0 0 28px rgba(220, 230, 245, 0.24);
+      transform: translateY(-1px);
+    }
+
+    .btn-mercury:hover::after {
+      left: 135%;
+    }
+
+    /* Subtle Architectural Grid Lines */
+    .arch-grid-bg {
+      background-image:
+        linear-gradient(to right, rgba(255, 255, 255, 0.03) 1px, transparent 1px),
+        linear-gradient(to bottom, rgba(255, 255, 255, 0.03) 1px, transparent 1px);
+      background-size: 72px 72px;
+    }
+
+    /* Iridescent Horizontal Hairline Divider */
+    .iridescent-divider {
+      height: 1px;
+      background: linear-gradient(
+        90deg,
+        transparent 0%,
+        rgba(255, 255, 255, 0.16) 20%,
+        rgba(220, 228, 240, 0.42) 50%,
+        rgba(255, 255, 255, 0.16) 80%,
+        transparent 100%
+      );
+    }
+
+    /* Custom Scrollbar */
+    ::-webkit-scrollbar {
+      width: 6px;
+    }
+    ::-webkit-scrollbar-track {
+      background: #000000;
+    }
+    ::-webkit-scrollbar-thumb {
+      background: #27272d;
+      border-radius: 9999px;
+    }
+    ::-webkit-scrollbar-thumb:hover {
+      background: #52525e;
+    }
+
+    /* Mobile navigation */
+    @media (max-width: 767px) {
+      #menu-toggle:checked ~ #mobile-menu { display: block; }
+    }
+    #menu-toggle:checked ~ div label .icon-open { display: none; }
+    #menu-toggle:checked ~ div label .icon-close { display: block; }
+    .icon-close { display: none; }
+  </style>
+</head>
+<body class="bg-black text-white selection:bg-white selection:text-black">
+
+  <!-- ========================================================================
+       QUICK CONFIGURATION GUIDE FOR CLOUDFLARE PAGES / GITHUB PAGES:
+       1. BOOKSY_URL (script at the bottom) is set to https://anomalyphotography.booksy.com/a/
+       2. Photos live in img/ (full size) and img/t/ (thumbnails).
+       ======================================================================== -->
+
+  <!-- 1. MINIMAL TOP NAVIGATION -->
+  <header class="fixed top-0 inset-x-0 z-40 bg-black/80 backdrop-blur-md border-b border-white/[0.08]">
+    <input type="checkbox" id="menu-toggle" class="peer hidden" />
+    <div class="max-w-7xl mx-auto px-5 sm:px-8 lg:px-12 h-16 sm:h-20 flex items-center justify-between gap-3">
+      <!-- Brand Mark -->
+      <a href="#" class="group flex items-baseline gap-2 min-w-0 focus:outline-none">
+        <span class="text-[13px] sm:hidden font-medium tracking-[0.22em] uppercase text-white truncate">
+          ANOMALY
+        </span>
+        <span class="hidden sm:inline text-base font-medium tracking-[0.28em] uppercase text-white transition-opacity group-hover:opacity-80">
+          ANOMALY PHOTOGRAPHY
+        </span>
+        <span class="shrink-0 font-mono text-[10px] tracking-[0.25em] uppercase px-2 py-0.5 rounded-full border border-white/25 text-white/75 group-hover:border-white/60 group-hover:text-white transition-colors">
+          NYC
+        </span>
+      </a>
+
+      <!-- Desktop Navigation -->
+      <nav aria-label="Primary Navigation" class="hidden md:flex items-center gap-7 lg:gap-9">
+        <a href="#portfolio" class="text-[13px] uppercase tracking-[0.2em] text-white/70 hover:text-white transition-colors py-2">Portfolio</a>
+        <a href="#services" class="text-[13px] uppercase tracking-[0.2em] text-white/70 hover:text-white transition-colors py-2">Services</a>
+        <a href="#contact" class="text-[13px] uppercase tracking-[0.2em] text-white/70 hover:text-white transition-colors py-2">Contact</a>
+        <a href="#book" class="text-[13px] uppercase tracking-[0.2em] text-white border border-white/30 hover:border-white px-4 py-2 rounded-full transition-all hover:bg-white hover:text-black">Book</a>
+      </nav>
+
+      <label for="menu-toggle" class="md:hidden inline-flex items-center justify-center w-11 h-11 -mr-2 rounded-full border border-white/20 text-white cursor-pointer" aria-label="Open menu">
+        <svg class="icon-open w-5 h-5" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24" aria-hidden="true">
+          <path stroke-linecap="round" d="M4 7h16M4 12h16M4 17h16" />
+        </svg>
+        <svg class="icon-close w-5 h-5" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24" aria-hidden="true">
+          <path stroke-linecap="round" d="M6 6l12 12M18 6L6 18" />
+        </svg>
+      </label>
+    </div>
+
+    <!-- Mobile Navigation -->
+    <nav id="mobile-menu" class="hidden md:!hidden border-t border-white/10 bg-black/95 px-5 py-4 flex-col gap-1">
+      <a href="#portfolio" class="block py-3 text-sm uppercase tracking-[0.22em] text-white/80 hover:text-white" onclick="document.getElementById('menu-toggle').checked=false">Portfolio</a>
+      <a href="#services" class="block py-3 text-sm uppercase tracking-[0.22em] text-white/80 hover:text-white" onclick="document.getElementById('menu-toggle').checked=false">Services</a>
+      <a href="#contact" class="block py-3 text-sm uppercase tracking-[0.22em] text-white/80 hover:text-white" onclick="document.getElementById('menu-toggle').checked=false">Contact</a>
+      <a href="#book" class="mt-2 block w-full text-center px-4 py-3 text-sm uppercase tracking-[0.22em] text-white border border-white/30 rounded-full hover:bg-white hover:text-black" onclick="document.getElementById('menu-toggle').checked=false">Book</a>
+    </nav>
+  </header>
+
+  <main>
+    <!-- 2. HERO SECTION -->
+    <section class="relative min-h-screen flex flex-col justify-center items-center text-center px-5 sm:px-8 pt-28 pb-20 arch-grid-bg overflow-hidden">
+      <!-- Subtle Ambient Pearlescent Radial Glow -->
+      <div aria-hidden="true" class="pointer-events-none absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[34rem] h-[34rem] sm:w-[48rem] sm:h-[48rem] rounded-full opacity-[0.09] blur-3xl"
+           style="background: radial-gradient(circle, #ffffff 0%, #94a3b8 40%, transparent 72%);">
+      </div>
+
+      <div class="relative z-10 max-w-4xl mx-auto flex flex-col items-center">
+        <!-- Micro Kicker -->
+        <div class="inline-flex items-center gap-3 px-4 py-1.5 rounded-full border border-white/15 bg-white/[0.02] mb-8">
+          <span class="w-1.5 h-1.5 rounded-full bg-white animate-pulse"></span>
+          <span class="font-mono text-[11px] uppercase tracking-[0.28em] text-white/75">
+            New York City &bull; Visual Direction
+          </span>
+        </div>
+
+        <!-- Editorial Headline -->
+        <h1 class="iridescent-text text-4xl sm:text-6xl md:text-7xl lg:text-[5.25rem] font-light tracking-[0.14em] uppercase leading-[1.08] mb-7">
+          ANOMALY PHOTOGRAPHY NYC
+        </h1>
+
+        <!-- Subtitle -->
+        <p class="max-w-xl text-base sm:text-lg md:text-xl font-light text-white/70 tracking-[0.04em] leading-relaxed mb-12">
+          Architectural, Luxury &amp; Editorial Visuals in New York City.
+        </p>
+
+        <!-- Primary CTA -->
+        <div class="flex flex-col sm:flex-row items-center gap-4">
+          <a href="#book" data-booksy-link class="btn-mercury rounded-full px-9 py-4 text-xs sm:text-sm uppercase tracking-[0.24em] font-medium text-white inline-flex items-center gap-3">
+            <span>Book via Booksy</span>
+            <svg class="w-4 h-4 text-white/80" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M17.25 8.25L21 12m0 0l-3.75 3.75M21 12H3" />
+            </svg>
+          </a>
+          <a href="#portfolio" class="rounded-full px-8 py-4 text-xs sm:text-sm uppercase tracking-[0.24em] text-white/65 hover:text-white transition-colors">
+            Explore Archive
+          </a>
+        </div>
+      </div>
+
+      <!-- Bottom Scroll Indicator -->
+      <div class="absolute bottom-8 left-1/2 -translate-x-1/2 flex flex-col items-center gap-2 opacity-45">
+        <span class="font-mono text-[10px] tracking-[0.3em] uppercase">Scroll</span>
+        <div class="w-px h-8 bg-gradient-to-b from-white to-transparent"></div>
+      </div>
+    </section>
+
+    <div class="iridescent-divider"></div>
+
+    <!-- 3. CURATED PORTFOLIO GALLERY -->
+    <section id="portfolio" class="py-24 sm:py-32 px-5 sm:px-8 lg:px-12 max-w-7xl mx-auto">
+      <!-- Section Header -->
+      <div class="flex flex-col md:flex-row md:items-end justify-between mb-14 sm:mb-20 gap-6">
+        <div>
+          <p class="font-mono text-xs uppercase tracking-[0.28em] text-white/50 mb-3">
+            Selected Works &mdash; Monochrome &amp; Neon Archive
+          </p>
+          <h2 class="text-2xl sm:text-4xl font-light tracking-[0.16em] uppercase text-white">
+            Curated Portfolio
+          </h2>
+        </div>
+        <p class="text-sm font-light text-white/60 max-w-md leading-relaxed">
+          Precision framing, high-contrast chiaroscuro lighting, and architectural stillness. Select any frame to inspect in full screen.
+        </p>
+      </div>
+
+      <!-- Asymmetric Editorial Grid (featured frames) -->
+      <div class="grid grid-cols-1 md:grid-cols-12 gap-6 lg:gap-8">
+
+        <!-- 01 / ARCHITECTURE -->
+        <article
+          onclick="openLightbox(0)"
+          role="button"
+          tabindex="0"
+          aria-label="Open 140 Broadway, After Hours"
+          onkeydown="if(event.key==='Enter') openLightbox(0)"
+          class="iridescent-frame group md:col-span-7 rounded-2xl overflow-hidden cursor-pointer flex flex-col justify-between h-[460px] sm:h-[560px] lg:h-[640px]"
+        >
+          <div class="relative w-full h-full flex-1 overflow-hidden bg-[#050507]">
+            <img src="img/door140-bw.jpg" alt="140 Broadway, After Hours - Revolving glass, a lit tree and a single number holding the frame. Lower Manhattan in black and white." loading="eager" decoding="async" class="absolute inset-0 w-full h-full object-cover transition-transform duration-700 ease-out group-hover:scale-[1.03]" style="object-position:50% 55%" />
+
+            <div class="absolute inset-x-0 bottom-0 p-6 sm:p-8 bg-gradient-to-t from-black via-black/80 to-transparent flex items-end justify-between">
+              <div>
+                <span class="font-mono text-[11px] tracking-[0.26em] text-white/60 block mb-1.5">
+                  01 / ARCHITECTURE
+                </span>
+                <h3 class="text-lg sm:text-xl font-light tracking-[0.12em] uppercase text-white">
+                  140 Broadway, After Hours
+                </h3>
+              </div>
+              <span class="w-9 h-9 rounded-full border border-white/25 flex items-center justify-center text-white/80 group-hover:bg-white group-hover:text-black transition-all">
+                +
+              </span>
+            </div>
+          </div>
+        </article>
+
+        <!-- 02 / SCULPTURE &amp; FORM -->
+        <article
+          onclick="openLightbox(1)"
+          role="button"
+          tabindex="0"
+          aria-label="Open Bronze, Awake"
+          onkeydown="if(event.key==='Enter') openLightbox(1)"
+          class="iridescent-frame group md:col-span-5 rounded-2xl overflow-hidden cursor-pointer flex flex-col justify-between h-[460px] sm:h-[560px] lg:h-[640px]"
+        >
+          <div class="relative w-full h-full flex-1 overflow-hidden bg-[#050507]">
+            <img src="img/statue-eyes-neon-tie.jpg" alt="Bronze, Awake - A monochrome bronze study with two points of neon. The eyes wake up and the tie glows violet." loading="eager" decoding="async" class="absolute inset-0 w-full h-full object-cover transition-transform duration-700 ease-out group-hover:scale-[1.03]" style="object-position:50% 30%" />
+
+            <div class="absolute inset-x-0 bottom-0 p-6 sm:p-8 bg-gradient-to-t from-black via-black/80 to-transparent flex items-end justify-between">
+              <div>
+                <span class="font-mono text-[11px] tracking-[0.26em] text-white/60 block mb-1.5">
+                  02 / SCULPTURE &amp; FORM
+                </span>
+                <h3 class="text-lg sm:text-xl font-light tracking-[0.12em] uppercase text-white">
+                  Bronze, Awake
+                </h3>
+              </div>
+              <span class="w-9 h-9 rounded-full border border-white/25 flex items-center justify-center text-white/80 group-hover:bg-white group-hover:text-black transition-all">
+                +
+              </span>
+            </div>
+          </div>
+        </article>
+
+        <!-- 03 / STREET &amp; COLOR -->
+        <article
+          onclick="openLightbox(2)"
+          role="button"
+          tabindex="0"
+          aria-label="Open Radio Row, Passing"
+          onkeydown="if(event.key==='Enter') openLightbox(2)"
+          class="iridescent-frame group md:col-span-5 rounded-2xl overflow-hidden cursor-pointer flex flex-col justify-between h-[460px] sm:h-[560px] lg:h-[640px]"
+        >
+          <div class="relative w-full h-full flex-1 overflow-hidden bg-[#050507]">
+            <img src="img/walker-redblue.jpg" alt="Radio Row, Passing - One red sign, one blue figure in motion, everything else drained to silver." loading="lazy" decoding="async" class="absolute inset-0 w-full h-full object-cover transition-transform duration-700 ease-out group-hover:scale-[1.03]" style="object-position:50% 50%" />
+
+            <div class="absolute inset-x-0 bottom-0 p-6 sm:p-8 bg-gradient-to-t from-black via-black/80 to-transparent flex items-end justify-between">
+              <div>
+                <span class="font-mono text-[11px] tracking-[0.26em] text-white/60 block mb-1.5">
+                  03 / STREET &amp; COLOR
+                </span>
+                <h3 class="text-lg sm:text-xl font-light tracking-[0.12em] uppercase text-white">
+                  Radio Row, Passing
+                </h3>
+              </div>
+              <span class="w-9 h-9 rounded-full border border-white/25 flex items-center justify-center text-white/80 group-hover:bg-white group-hover:text-black transition-all">
+                +
+              </span>
+            </div>
+          </div>
+        </article>
+
+        <!-- 04 / NEON &amp; COSMIC -->
+        <article
+          onclick="openLightbox(3)"
+          role="button"
+          tabindex="0"
+          aria-label="Open Tower, Pulsar"
+          onkeydown="if(event.key==='Enter') openLightbox(3)"
+          class="iridescent-frame group md:col-span-7 rounded-2xl overflow-hidden cursor-pointer flex flex-col justify-between h-[460px] sm:h-[560px] lg:h-[640px]"
+        >
+          <div class="relative w-full h-full flex-1 overflow-hidden bg-[#050507]">
+            <img src="img/tower-pulsar.jpg" alt="Tower, Pulsar - A Financial District facade pushed through ultraviolet and acid green until the glass hums." loading="lazy" decoding="async" class="absolute inset-0 w-full h-full object-cover transition-transform duration-700 ease-out group-hover:scale-[1.03]" style="object-position:50% 40%" />
+
+            <div class="absolute inset-x-0 bottom-0 p-6 sm:p-8 bg-gradient-to-t from-black via-black/80 to-transparent flex items-end justify-between">
+              <div>
+                <span class="font-mono text-[11px] tracking-[0.26em] text-white/60 block mb-1.5">
+                  04 / NEON &amp; COSMIC
+                </span>
+                <h3 class="text-lg sm:text-xl font-light tracking-[0.12em] uppercase text-white">
+                  Tower, Pulsar
+                </h3>
+              </div>
+              <span class="w-9 h-9 rounded-full border border-white/25 flex items-center justify-center text-white/80 group-hover:bg-white group-hover:text-black transition-all">
+                +
+              </span>
+            </div>
+          </div>
+        </article>
+
+      </div>
+
+      <!-- Archive: full set -->
+      <div class="mt-20 sm:mt-28 mb-10 flex items-end justify-between gap-6">
+        <div>
+          <p class="font-mono text-xs uppercase tracking-[0.28em] text-white/50 mb-3">
+            The Archive &mdash; Neon, Cosmic &amp; Monochrome
+          </p>
+          <h2 class="text-xl sm:text-3xl font-light tracking-[0.16em] uppercase text-white">
+            More Frames
+          </h2>
+        </div>
+        <span class="hidden sm:block font-mono text-[11px] uppercase tracking-[0.25em] text-white/40">Tap any frame</span>
+      </div>
+      <div class="columns-2 lg:columns-3 gap-4 lg:gap-6">
+
+          <figure
+            onclick="openLightbox(4)"
+            role="button"
+            tabindex="0"
+            aria-label="Open Trinity, Wall Street"
+            onkeydown="if(event.key==='Enter') openLightbox(4)"
+            class="iridescent-frame group mb-4 lg:mb-6 break-inside-avoid rounded-xl overflow-hidden cursor-pointer"
+          >
+            <div class="relative overflow-hidden bg-[#050507]">
+              <img src="img/t/trinity-bw.jpg" width="640" height="800" alt="Trinity, Wall Street - Gothic spire at the end of a quiet canyon of stone and flags." loading="lazy" decoding="async" class="block w-full h-auto transition-transform duration-700 ease-out group-hover:scale-[1.03]" />
+              <figcaption class="absolute inset-x-0 bottom-0 p-4 bg-gradient-to-t from-black/90 to-transparent opacity-0 group-hover:opacity-100 focus-within:opacity-100 transition-opacity">
+                <span class="font-mono text-[10px] tracking-[0.24em] text-white/60 block mb-1">ARCHITECTURE</span>
+                <span class="text-sm font-light tracking-[0.1em] uppercase text-white">Trinity, Wall Street</span>
+              </figcaption>
+            </div>
+          </figure>
+
+          <figure
+            onclick="openLightbox(5)"
+            role="button"
+            tabindex="0"
+            aria-label="Open Weight of Bronze"
+            onkeydown="if(event.key==='Enter') openLightbox(5)"
+            class="iridescent-frame group mb-4 lg:mb-6 break-inside-avoid rounded-xl overflow-hidden cursor-pointer"
+          >
+            <div class="relative overflow-hidden bg-[#050507]">
+              <img src="img/t/statue-bw.jpg" width="640" height="800" alt="Weight of Bronze - High-contrast portrait of a bronze figure in dramatic monochrome." loading="lazy" decoding="async" class="block w-full h-auto transition-transform duration-700 ease-out group-hover:scale-[1.03]" />
+              <figcaption class="absolute inset-x-0 bottom-0 p-4 bg-gradient-to-t from-black/90 to-transparent opacity-0 group-hover:opacity-100 focus-within:opacity-100 transition-opacity">
+                <span class="font-mono text-[10px] tracking-[0.24em] text-white/60 block mb-1">SCULPTURE &amp; FORM</span>
+                <span class="text-sm font-light tracking-[0.1em] uppercase text-white">Weight of Bronze</span>
+              </figcaption>
+            </div>
+          </figure>
+
+          <figure
+            onclick="openLightbox(6)"
+            role="button"
+            tabindex="0"
+            aria-label="Open Trinity, Ink Burst"
+            onkeydown="if(event.key==='Enter') openLightbox(6)"
+            class="iridescent-frame group mb-4 lg:mb-6 break-inside-avoid rounded-xl overflow-hidden cursor-pointer"
+          >
+            <div class="relative overflow-hidden bg-[#050507]">
+              <img src="img/t/trinity-ink.jpg" width="640" height="800" alt="Trinity, Ink Burst - The spire in silver with a violet ink burst and cobalt flares." loading="lazy" decoding="async" class="block w-full h-auto transition-transform duration-700 ease-out group-hover:scale-[1.03]" />
+              <figcaption class="absolute inset-x-0 bottom-0 p-4 bg-gradient-to-t from-black/90 to-transparent opacity-0 group-hover:opacity-100 focus-within:opacity-100 transition-opacity">
+                <span class="font-mono text-[10px] tracking-[0.24em] text-white/60 block mb-1">STREET &amp; COLOR</span>
+                <span class="text-sm font-light tracking-[0.1em] uppercase text-white">Trinity, Ink Burst</span>
+              </figcaption>
+            </div>
+          </figure>
+
+          <figure
+            onclick="openLightbox(7)"
+            role="button"
+            tabindex="0"
+            aria-label="Open 140, Gradient Bleed"
+            onkeydown="if(event.key==='Enter') openLightbox(7)"
+            class="iridescent-frame group mb-4 lg:mb-6 break-inside-avoid rounded-xl overflow-hidden cursor-pointer"
+          >
+            <div class="relative overflow-hidden bg-[#050507]">
+              <img src="img/t/door140-gradient.jpg" width="640" height="800" alt="140, Gradient Bleed - The revolving door dissolved into a teal-to-violet gradient." loading="lazy" decoding="async" class="block w-full h-auto transition-transform duration-700 ease-out group-hover:scale-[1.03]" />
+              <figcaption class="absolute inset-x-0 bottom-0 p-4 bg-gradient-to-t from-black/90 to-transparent opacity-0 group-hover:opacity-100 focus-within:opacity-100 transition-opacity">
+                <span class="font-mono text-[10px] tracking-[0.24em] text-white/60 block mb-1">NEON &amp; COSMIC</span>
+                <span class="text-sm font-light tracking-[0.1em] uppercase text-white">140, Gradient Bleed</span>
+              </figcaption>
+            </div>
+          </figure>
+
+          <figure
+            onclick="openLightbox(8)"
+            role="button"
+            tabindex="0"
+            aria-label="Open Tilted Facade"
+            onkeydown="if(event.key==='Enter') openLightbox(8)"
+            class="iridescent-frame group mb-4 lg:mb-6 break-inside-avoid rounded-xl overflow-hidden cursor-pointer"
+          >
+            <div class="relative overflow-hidden bg-[#050507]">
+              <img src="img/t/tilted-bw.jpg" width="640" height="800" alt="Tilted Facade - A steep upward angle turns a residential tower into pure geometry." loading="lazy" decoding="async" class="block w-full h-auto transition-transform duration-700 ease-out group-hover:scale-[1.03]" />
+              <figcaption class="absolute inset-x-0 bottom-0 p-4 bg-gradient-to-t from-black/90 to-transparent opacity-0 group-hover:opacity-100 focus-within:opacity-100 transition-opacity">
+                <span class="font-mono text-[10px] tracking-[0.24em] text-white/60 block mb-1">ARCHITECTURE</span>
+                <span class="text-sm font-light tracking-[0.1em] uppercase text-white">Tilted Facade</span>
+              </figcaption>
+            </div>
+          </figure>
+
+          <figure
+            onclick="openLightbox(9)"
+            role="button"
+            tabindex="0"
+            aria-label="Open Radio Row, Cobalt"
+            onkeydown="if(event.key==='Enter') openLightbox(9)"
+            class="iridescent-frame group mb-4 lg:mb-6 break-inside-avoid rounded-xl overflow-hidden cursor-pointer"
+          >
+            <div class="relative overflow-hidden bg-[#050507]">
+              <img src="img/t/radiorow-gradient-bleed.jpg" width="640" height="800" alt="Radio Row, Cobalt - Neon script floating in a deep blue gradient bleed." loading="lazy" decoding="async" class="block w-full h-auto transition-transform duration-700 ease-out group-hover:scale-[1.03]" />
+              <figcaption class="absolute inset-x-0 bottom-0 p-4 bg-gradient-to-t from-black/90 to-transparent opacity-0 group-hover:opacity-100 focus-within:opacity-100 transition-opacity">
+                <span class="font-mono text-[10px] tracking-[0.24em] text-white/60 block mb-1">NEON &amp; COSMIC</span>
+                <span class="text-sm font-light tracking-[0.1em] uppercase text-white">Radio Row, Cobalt</span>
+              </figcaption>
+            </div>
+          </figure>
+
+          <figure
+            onclick="openLightbox(10)"
+            role="button"
+            tabindex="0"
+            aria-label="Open Cutout Reveal"
+            onkeydown="if(event.key==='Enter') openLightbox(10)"
+            class="iridescent-frame group mb-4 lg:mb-6 break-inside-avoid rounded-xl overflow-hidden cursor-pointer"
+          >
+            <div class="relative overflow-hidden bg-[#050507]">
+              <img src="img/t/statue-cutout-reveal.jpg" width="640" height="800" alt="Cutout Reveal - Two circular windows of color cut into a black-and-white bronze." loading="lazy" decoding="async" class="block w-full h-auto transition-transform duration-700 ease-out group-hover:scale-[1.03]" />
+              <figcaption class="absolute inset-x-0 bottom-0 p-4 bg-gradient-to-t from-black/90 to-transparent opacity-0 group-hover:opacity-100 focus-within:opacity-100 transition-opacity">
+                <span class="font-mono text-[10px] tracking-[0.24em] text-white/60 block mb-1">SCULPTURE &amp; FORM</span>
+                <span class="text-sm font-light tracking-[0.1em] uppercase text-white">Cutout Reveal</span>
+              </figcaption>
+            </div>
+          </figure>
+
+          <figure
+            onclick="openLightbox(11)"
+            role="button"
+            tabindex="0"
+            aria-label="Open Trinity x Radio Row"
+            onkeydown="if(event.key==='Enter') openLightbox(11)"
+            class="iridescent-frame group mb-4 lg:mb-6 break-inside-avoid rounded-xl overflow-hidden cursor-pointer"
+          >
+            <div class="relative overflow-hidden bg-[#050507]">
+              <img src="img/t/trinity-radiorow-collage.jpg" width="640" height="800" alt="Trinity x Radio Row - Neon strips from Radio Row sliced across the Trinity vista." loading="lazy" decoding="async" class="block w-full h-auto transition-transform duration-700 ease-out group-hover:scale-[1.03]" />
+              <figcaption class="absolute inset-x-0 bottom-0 p-4 bg-gradient-to-t from-black/90 to-transparent opacity-0 group-hover:opacity-100 focus-within:opacity-100 transition-opacity">
+                <span class="font-mono text-[10px] tracking-[0.24em] text-white/60 block mb-1">STREET &amp; COLOR</span>
+                <span class="text-sm font-light tracking-[0.1em] uppercase text-white">Trinity x Radio Row</span>
+              </figcaption>
+            </div>
+          </figure>
+
+          <figure
+            onclick="openLightbox(12)"
+            role="button"
+            tabindex="0"
+            aria-label="Open 140, Quasar Melt"
+            onkeydown="if(event.key==='Enter') openLightbox(12)"
+            class="iridescent-frame group mb-4 lg:mb-6 break-inside-avoid rounded-xl overflow-hidden cursor-pointer"
+          >
+            <div class="relative overflow-hidden bg-[#050507]">
+              <img src="img/t/door140-quasar.jpg" width="640" height="800" alt="140, Quasar Melt - Thermal-map color melting over the revolving door." loading="lazy" decoding="async" class="block w-full h-auto transition-transform duration-700 ease-out group-hover:scale-[1.03]" />
+              <figcaption class="absolute inset-x-0 bottom-0 p-4 bg-gradient-to-t from-black/90 to-transparent opacity-0 group-hover:opacity-100 focus-within:opacity-100 transition-opacity">
+                <span class="font-mono text-[10px] tracking-[0.24em] text-white/60 block mb-1">NEON &amp; COSMIC</span>
+                <span class="text-sm font-light tracking-[0.1em] uppercase text-white">140, Quasar Melt</span>
+              </figcaption>
+            </div>
+          </figure>
+
+          <figure
+            onclick="openLightbox(13)"
+            role="button"
+            tabindex="0"
+            aria-label="Open Brooklyn Bridge Platform"
+            onkeydown="if(event.key==='Enter') openLightbox(13)"
+            class="iridescent-frame group mb-4 lg:mb-6 break-inside-avoid rounded-xl overflow-hidden cursor-pointer"
+          >
+            <div class="relative overflow-hidden bg-[#050507]">
+              <img src="img/t/bridge-duotone.jpg" width="640" height="800" alt="Brooklyn Bridge Platform - Duotone halves in violet and fuchsia on the downtown platform." loading="lazy" decoding="async" class="block w-full h-auto transition-transform duration-700 ease-out group-hover:scale-[1.03]" />
+              <figcaption class="absolute inset-x-0 bottom-0 p-4 bg-gradient-to-t from-black/90 to-transparent opacity-0 group-hover:opacity-100 focus-within:opacity-100 transition-opacity">
+                <span class="font-mono text-[10px] tracking-[0.24em] text-white/60 block mb-1">NEON &amp; COSMIC</span>
+                <span class="text-sm font-light tracking-[0.1em] uppercase text-white">Brooklyn Bridge Platform</span>
+              </figcaption>
+            </div>
+          </figure>
+
+          <figure
+            onclick="openLightbox(14)"
+            role="button"
+            tabindex="0"
+            aria-label="Open Tilted, Quasar"
+            onkeydown="if(event.key==='Enter') openLightbox(14)"
+            class="iridescent-frame group mb-4 lg:mb-6 break-inside-avoid rounded-xl overflow-hidden cursor-pointer"
+          >
+            <div class="relative overflow-hidden bg-[#050507]">
+              <img src="img/t/tilted-quasar.jpg" width="640" height="800" alt="Tilted, Quasar - The tilted facade rendered in heat-map neon." loading="lazy" decoding="async" class="block w-full h-auto transition-transform duration-700 ease-out group-hover:scale-[1.03]" />
+              <figcaption class="absolute inset-x-0 bottom-0 p-4 bg-gradient-to-t from-black/90 to-transparent opacity-0 group-hover:opacity-100 focus-within:opacity-100 transition-opacity">
+                <span class="font-mono text-[10px] tracking-[0.24em] text-white/60 block mb-1">NEON &amp; COSMIC</span>
+                <span class="text-sm font-light tracking-[0.1em] uppercase text-white">Tilted, Quasar</span>
+              </figcaption>
+            </div>
+          </figure>
+
+          <figure
+            onclick="openLightbox(15)"
+            role="button"
+            tabindex="0"
+            aria-label="Open Radio Row, Glitch"
+            onkeydown="if(event.key==='Enter') openLightbox(15)"
+            class="iridescent-frame group mb-4 lg:mb-6 break-inside-avoid rounded-xl overflow-hidden cursor-pointer"
+          >
+            <div class="relative overflow-hidden bg-[#050507]">
+              <img src="img/t/radiorow-glitch.jpg" width="640" height="800" alt="Radio Row, Glitch - Horizontal signal bands tear through the neon sign." loading="lazy" decoding="async" class="block w-full h-auto transition-transform duration-700 ease-out group-hover:scale-[1.03]" />
+              <figcaption class="absolute inset-x-0 bottom-0 p-4 bg-gradient-to-t from-black/90 to-transparent opacity-0 group-hover:opacity-100 focus-within:opacity-100 transition-opacity">
+                <span class="font-mono text-[10px] tracking-[0.24em] text-white/60 block mb-1">NEON &amp; COSMIC</span>
+                <span class="text-sm font-light tracking-[0.1em] uppercase text-white">Radio Row, Glitch</span>
+              </figcaption>
+            </div>
+          </figure>
+
+          <figure
+            onclick="openLightbox(16)"
+            role="button"
+            tabindex="0"
+            aria-label="Open The Cube, Portal"
+            onkeydown="if(event.key==='Enter') openLightbox(16)"
+            class="iridescent-frame group mb-4 lg:mb-6 break-inside-avoid rounded-xl overflow-hidden cursor-pointer"
+          >
+            <div class="relative overflow-hidden bg-[#050507]">
+              <img src="img/t/cube-quasar.jpg" width="640" height="800" alt="The Cube, Portal - A black cube balanced on its point, with its hole lit like a portal." loading="lazy" decoding="async" class="block w-full h-auto transition-transform duration-700 ease-out group-hover:scale-[1.03]" />
+              <figcaption class="absolute inset-x-0 bottom-0 p-4 bg-gradient-to-t from-black/90 to-transparent opacity-0 group-hover:opacity-100 focus-within:opacity-100 transition-opacity">
+                <span class="font-mono text-[10px] tracking-[0.24em] text-white/60 block mb-1">NEON &amp; COSMIC</span>
+                <span class="text-sm font-light tracking-[0.1em] uppercase text-white">The Cube, Portal</span>
+              </figcaption>
+            </div>
+          </figure>
+
+          <figure
+            onclick="openLightbox(17)"
+            role="button"
+            tabindex="0"
+            aria-label="Open Platform, Quasar"
+            onkeydown="if(event.key==='Enter') openLightbox(17)"
+            class="iridescent-frame group mb-4 lg:mb-6 break-inside-avoid rounded-xl overflow-hidden cursor-pointer"
+          >
+            <div class="relative overflow-hidden bg-[#050507]">
+              <img src="img/t/bridge-quasar.jpg" width="800" height="533" alt="Platform, Quasar - Station signage wrapped in cosmic color." loading="lazy" decoding="async" class="block w-full h-auto transition-transform duration-700 ease-out group-hover:scale-[1.03]" />
+              <figcaption class="absolute inset-x-0 bottom-0 p-4 bg-gradient-to-t from-black/90 to-transparent opacity-0 group-hover:opacity-100 focus-within:opacity-100 transition-opacity">
+                <span class="font-mono text-[10px] tracking-[0.24em] text-white/60 block mb-1">NEON &amp; COSMIC</span>
+                <span class="text-sm font-light tracking-[0.1em] uppercase text-white">Platform, Quasar</span>
+              </figcaption>
+            </div>
+          </figure>
+
+      </div>
+    </section>
+
+    <div class="iridescent-divider"></div>
+
+    <!-- 4. SERVICES & OFFERINGS -->
+    <section id="services" class="py-24 sm:py-32 px-5 sm:px-8 lg:px-12 max-w-6xl mx-auto">
+      <div class="mb-14 sm:mb-20">
+        <p class="font-mono text-xs uppercase tracking-[0.28em] text-white/50 mb-3">
+          Commissions &amp; Production
+        </p>
+        <h2 class="text-2xl sm:text-4xl font-light tracking-[0.16em] uppercase text-white">
+          Services &amp; Offerings
+        </h2>
+      </div>
+
+      <!-- Confirmed session rates -->
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-6 lg:gap-8 mb-16">
+        <div class="iridescent-frame rounded-2xl p-7 sm:p-9 bg-[#040406]">
+          <p class="font-mono text-[11px] uppercase tracking-[0.26em] text-white/50 mb-3">Holiday Sessions</p>
+          <p class="text-4xl sm:text-5xl font-light tracking-[0.08em] text-white mb-3">$35</p>
+          <p class="text-sm font-light text-white/65 leading-relaxed">
+            Holiday portrait sessions in New York City. Sessions booked on the holiday itself are billed at time and a half.
+          </p>
+        </div>
+        <div class="iridescent-frame rounded-2xl p-7 sm:p-9 bg-[#040406]">
+          <p class="font-mono text-[11px] uppercase tracking-[0.26em] text-white/50 mb-3">10 for 10</p>
+          <p class="text-4xl sm:text-5xl font-light tracking-[0.08em] text-white mb-3">$10</p>
+          <p class="text-sm font-light text-white/65 leading-relaxed">
+            A 10-minute shoot with 10 edited photos. A quick, precise session when you need new work fast.
+          </p>
+        </div>
+      </div>
+
+      <!-- Minimalist Typographic List with 1px Iridescent Dividers -->
+      <div class="border-t border-white/15">
+        <div class="group py-7 sm:py-9 border-b border-white/15 hover:border-white/45 transition-colors flex flex-col sm:flex-row sm:items-center justify-between gap-4 px-2 sm:px-4 hover:bg-white/[0.02] rounded-lg">
+          <div class="flex items-baseline gap-5 sm:gap-8">
+            <span class="font-mono text-xs text-white/45">01</span>
+            <div>
+              <h3 class="text-lg sm:text-2xl font-light tracking-[0.08em] uppercase text-white group-hover:translate-x-1 transition-transform">
+                Holiday Sessions
+              </h3>
+              <p class="text-xs sm:text-sm text-white/55 font-light mt-1">
+                $35. Sessions on the holiday itself are billed at time and a half.
+              </p>
+            </div>
+          </div>
+          <a href="#book" data-booksy-link class="self-start sm:self-center font-mono text-xs uppercase tracking-[0.22em] text-white/80 hover:text-black hover:bg-white border border-white/25 hover:border-white px-5 py-2.5 rounded-full transition-all">
+            Reserve &rarr;
+          </a>
+        </div>
+
+        <div class="group py-7 sm:py-9 border-b border-white/15 hover:border-white/45 transition-colors flex flex-col sm:flex-row sm:items-center justify-between gap-4 px-2 sm:px-4 hover:bg-white/[0.02] rounded-lg">
+          <div class="flex items-baseline gap-5 sm:gap-8">
+            <span class="font-mono text-xs text-white/45">02</span>
+            <div>
+              <h3 class="text-lg sm:text-2xl font-light tracking-[0.08em] uppercase text-white group-hover:translate-x-1 transition-transform">
+                10 for 10
+              </h3>
+              <p class="text-xs sm:text-sm text-white/55 font-light mt-1">
+                $10. Ten minutes, ten edited photos.
+              </p>
+            </div>
+          </div>
+          <a href="#book" data-booksy-link class="self-start sm:self-center font-mono text-xs uppercase tracking-[0.22em] text-white/80 hover:text-black hover:bg-white border border-white/25 hover:border-white px-5 py-2.5 rounded-full transition-all">
+            Reserve &rarr;
+          </a>
+        </div>
+
+        <div class="group py-7 sm:py-9 border-b border-white/15 hover:border-white/45 transition-colors flex flex-col sm:flex-row sm:items-center justify-between gap-4 px-2 sm:px-4 hover:bg-white/[0.02] rounded-lg">
+          <div class="flex items-baseline gap-5 sm:gap-8">
+            <span class="font-mono text-xs text-white/45">03</span>
+            <div>
+              <h3 class="text-lg sm:text-2xl font-light tracking-[0.08em] uppercase text-white group-hover:translate-x-1 transition-transform">
+                Professional Headshots
+              </h3>
+              <p class="text-xs sm:text-sm text-white/55 font-light mt-1">
+                Executive, corporate, and agency-standard portraits with sculpted studio lighting.
+              </p>
+            </div>
+          </div>
+          <a href="#book" data-booksy-link class="self-start sm:self-center font-mono text-xs uppercase tracking-[0.22em] text-white/80 hover:text-black hover:bg-white border border-white/25 hover:border-white px-5 py-2.5 rounded-full transition-all">
+            Reserve &rarr;
+          </a>
+        </div>
+
+        <div class="group py-7 sm:py-9 border-b border-white/15 hover:border-white/45 transition-colors flex flex-col sm:flex-row sm:items-center justify-between gap-4 px-2 sm:px-4 hover:bg-white/[0.02] rounded-lg">
+          <div class="flex items-baseline gap-5 sm:gap-8">
+            <span class="font-mono text-xs text-white/45">04</span>
+            <div>
+              <h3 class="text-lg sm:text-2xl font-light tracking-[0.08em] uppercase text-white group-hover:translate-x-1 transition-transform">
+                Creative &amp; Editorial Headshots
+              </h3>
+              <p class="text-xs sm:text-sm text-white/55 font-light mt-1">
+                High-fashion, dramatic monochrome, and avant-garde portraiture for artists and talent.
+              </p>
+            </div>
+          </div>
+          <a href="#book" data-booksy-link class="self-start sm:self-center font-mono text-xs uppercase tracking-[0.22em] text-white/80 hover:text-black hover:bg-white border border-white/25 hover:border-white px-5 py-2.5 rounded-full transition-all">
+            Reserve &rarr;
+          </a>
+        </div>
+
+        <div class="group py-7 sm:py-9 border-b border-white/15 hover:border-white/45 transition-colors flex flex-col sm:flex-row sm:items-center justify-between gap-4 px-2 sm:px-4 hover:bg-white/[0.02] rounded-lg">
+          <div class="flex items-baseline gap-5 sm:gap-8">
+            <span class="font-mono text-xs text-white/45">05</span>
+            <div>
+              <h3 class="text-lg sm:text-2xl font-light tracking-[0.08em] uppercase text-white group-hover:translate-x-1 transition-transform">
+                Lifestyle &amp; Luxury Shoots
+              </h3>
+              <p class="text-xs sm:text-sm text-white/55 font-light mt-1">
+                On-location NYC editorial campaigns, architectural spaces, and bespoke brand storytelling.
+              </p>
+            </div>
+          </div>
+          <a href="#book" data-booksy-link class="self-start sm:self-center font-mono text-xs uppercase tracking-[0.22em] text-white/80 hover:text-black hover:bg-white border border-white/25 hover:border-white px-5 py-2.5 rounded-full transition-all">
+            Reserve &rarr;
+          </a>
+        </div>
+
+        <div class="group py-7 sm:py-9 border-b border-white/15 hover:border-white/45 transition-colors flex flex-col sm:flex-row sm:items-center justify-between gap-4 px-2 sm:px-4 hover:bg-white/[0.02] rounded-lg">
+          <div class="flex items-baseline gap-5 sm:gap-8">
+            <span class="font-mono text-xs text-white/45">06</span>
+            <div>
+              <h3 class="text-lg sm:text-2xl font-light tracking-[0.08em] uppercase text-white group-hover:translate-x-1 transition-transform">
+                Music Videos &amp; Visual Direction
+              </h3>
+              <p class="text-xs sm:text-sm text-white/55 font-light mt-1">
+                Motion production, creative treatment, and atmospheric visuals for musicians and performers.
+              </p>
+            </div>
+          </div>
+          <a href="#book" data-booksy-link class="self-start sm:self-center font-mono text-xs uppercase tracking-[0.22em] text-white/80 hover:text-black hover:bg-white border border-white/25 hover:border-white px-5 py-2.5 rounded-full transition-all">
+            Reserve &rarr;
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <div class="iridescent-divider"></div>
+
+    <!-- CONTACT -->
+    <section id="contact" class="py-24 sm:py-32 px-5 sm:px-8 lg:px-12 max-w-6xl mx-auto">
+      <div class="mb-14 sm:mb-16">
+        <p class="font-mono text-xs uppercase tracking-[0.28em] text-white/50 mb-3">
+          Studio Correspondence
+        </p>
+        <h2 class="text-2xl sm:text-4xl font-light tracking-[0.16em] uppercase text-white">
+          Contact
+        </h2>
+        <p class="mt-5 max-w-xl text-sm sm:text-base font-light text-white/60 leading-relaxed">
+          Book a session on Booksy, or reach the studio directly. New York City.
+        </p>
+      </div>
+
+      <div class="grid grid-cols-1 sm:grid-cols-2 gap-px bg-white/10 border border-white/10">
+        <a href="mailto:hello@anomalynyc.me" class="group bg-black p-7 sm:p-9 hover:bg-white/[0.03] transition-colors">
+          <p class="font-mono text-[11px] uppercase tracking-[0.26em] text-white/45 mb-3">Email</p>
+          <p class="text-lg sm:text-xl font-light tracking-[0.04em] text-white group-hover:opacity-80 break-all">hello@anomalynyc.me</p>
+        </a>
+        <a href="https://anomalyphotography.booksy.com/a/" data-booksy-link target="_blank" rel="noopener noreferrer" class="group bg-black p-7 sm:p-9 hover:bg-white/[0.03] transition-colors">
+          <p class="font-mono text-[11px] uppercase tracking-[0.26em] text-white/45 mb-3">Book</p>
+          <p class="text-lg sm:text-xl font-light tracking-[0.04em] text-white group-hover:opacity-80">Booksy &rarr;</p>
+        </a>
+        <a href="https://instagram.com/anomalyphotography.nyc" target="_blank" rel="noopener noreferrer" class="group bg-black p-7 sm:p-9 hover:bg-white/[0.03] transition-colors">
+          <p class="font-mono text-[11px] uppercase tracking-[0.26em] text-white/45 mb-3">Instagram</p>
+          <p class="text-lg sm:text-xl font-light tracking-[0.04em] text-white group-hover:opacity-80">@anomalyphotography.nyc</p>
+        </a>
+        <a href="https://wa.me/anomaly.nyc" target="_blank" rel="noopener noreferrer" class="group bg-black p-7 sm:p-9 hover:bg-white/[0.03] transition-colors">
+          <p class="font-mono text-[11px] uppercase tracking-[0.26em] text-white/45 mb-3">WhatsApp</p>
+          <p class="text-lg sm:text-xl font-light tracking-[0.04em] text-white group-hover:opacity-80">anomaly.nyc</p>
+        </a>
+      </div>
+    </section>
+
+    <div class="iridescent-divider"></div>
+
+    <!-- DIRECT BOOKING & SOCIAL FOOTER -->
+    <footer id="book" class="py-24 sm:py-32 px-5 sm:px-8 lg:px-12 relative overflow-hidden">
+      <div class="max-w-5xl mx-auto">
+        <div class="iridescent-frame rounded-3xl p-8 sm:p-14 md:p-20 text-center bg-[#040406]">
+          <p class="font-mono text-xs uppercase tracking-[0.3em] text-white/55 mb-4">
+            Private Appointments &amp; Studio Dates
+          </p>
+          <h2 class="iridescent-text text-3xl sm:text-5xl font-light tracking-[0.14em] uppercase mb-6">
+            Reserve Your Session
+          </h2>
+          <p class="max-w-lg mx-auto text-sm sm:text-base font-light text-white/65 leading-relaxed mb-10">
+            Select your package, view live availability in New York City, and confirm your shoot instantly through Booksy. Or write the studio at
+            <a href="mailto:hello@anomalynyc.me" class="text-white underline decoration-white/30 underline-offset-4 hover:decoration-white">hello@anomalynyc.me</a>.
+          </p>
+
+          <a
+            href="https://anomalyphotography.booksy.com/a/"
+            target="_blank"
+            rel="noopener noreferrer"
+            data-booksy-link
+            class="btn-mercury rounded-full px-10 py-4 sm:px-12 sm:py-5 text-xs sm:text-sm uppercase tracking-[0.25em] font-medium text-white inline-flex items-center gap-3"
+          >
+            <span>Book Your Session on Booksy</span>
+            <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M4.5 19.5l15-15m0 0H8.25m11.25 0v11.25" />
+            </svg>
+          </a>
+
+          <div class="mt-14 pt-10 border-t border-white/10 flex flex-col items-center justify-center gap-5 sm:gap-8">
+            <a href="mailto:hello@anomalynyc.me" class="group inline-flex flex-wrap items-center justify-center gap-3 text-xs tracking-[0.16em] text-white/75 hover:text-white transition-colors py-1">
+              <span class="uppercase font-mono text-xs">Email</span>
+              <span class="text-white/50 group-hover:text-white transition-colors normal-case tracking-normal">hello@anomalynyc.me</span>
+            </a>
+            <div class="flex flex-col sm:flex-row items-center justify-center gap-5 sm:gap-10">
+              <a href="https://instagram.com/anomalyphotography.nyc" target="_blank" rel="noopener noreferrer" class="group inline-flex items-center gap-3 text-xs tracking-[0.16em] text-white/75 hover:text-white transition-colors py-1">
+                <span class="uppercase font-mono text-xs">Instagram</span>
+                <span class="text-white/50 group-hover:text-white transition-colors">@anomalyphotography.nyc</span>
+              </a>
+              <a href="https://wa.me/anomaly.nyc" target="_blank" rel="noopener noreferrer" class="group inline-flex items-center gap-3 text-xs tracking-[0.16em] text-white/75 hover:text-white transition-colors py-1">
+                <span class="uppercase font-mono text-xs">WhatsApp</span>
+                <span class="text-white/50 group-hover:text-white transition-colors">anomaly.nyc</span>
+              </a>
+              <a href="https://snapchat.com/add/anomalyphotography.nyc" target="_blank" rel="noopener noreferrer" class="group inline-flex items-center gap-3 text-xs tracking-[0.16em] text-white/75 hover:text-white transition-colors py-1">
+                <span class="uppercase font-mono text-xs">Snapchat</span>
+                <span class="text-white/50 group-hover:text-white transition-colors">@anomalyphotography.nyc</span>
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <div class="mt-12 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs font-mono tracking-[0.2em] uppercase text-white/40">
+          <span>&copy; <span id="year"></span> ANOMALY PHOTOGRAPHY NYC</span>
+          <span class="text-white/65">anomalynyc.me</span>
+        </div>
+      </div>
+    </footer>
+
+  </main>
+
+  <!-- ========================================================================
+       LIGHTBOX MODAL FOR FULL-FRAME INSPECTION
+       ======================================================================== -->
+  <div
+    id="lightbox"
+    role="dialog"
+    aria-modal="true"
+    aria-labelledby="lightbox-title"
+    class="fixed inset-0 z-50 hidden bg-black/95 backdrop-blur-xl flex items-center justify-center p-4 sm:p-8"
+    onclick="if(event.target === this) closeLightbox()"
+  >
+    <div class="iridescent-frame relative w-full max-w-4xl rounded-2xl bg-[#050507] overflow-hidden p-5 sm:p-8">
+      <!-- Top Lightbox Header -->
+      <div class="flex items-center justify-between pb-4 mb-5 border-b border-white/10">
+        <div>
+          <span id="lightbox-category" class="font-mono text-[11px] uppercase tracking-[0.25em] text-white/55 block"></span>
+          <h3 id="lightbox-title" class="text-lg sm:text-2xl font-light tracking-[0.12em] uppercase text-white mt-1"></h3>
+        </div>
+        <button
+          type="button"
+          onclick="closeLightbox()"
+          aria-label="Close modal"
+          class="w-10 h-10 rounded-full border border-white/25 hover:border-white hover:bg-white hover:text-black flex items-center justify-center text-white transition-colors"
+        >
+          &#10005;
+        </button>
+      </div>
+
+      <!-- Lightbox Visual Stage -->
+      <div id="lightbox-stage" class="w-full h-[56vh] sm:h-[64vh] rounded-xl overflow-hidden bg-black border border-white/10 flex items-center justify-center"></div>
+
+      <!-- Lightbox Footer & Controls -->
+      <div class="mt-5 flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+        <p id="lightbox-desc" class="text-xs sm:text-sm font-light text-white/65"></p>
+        <div class="flex items-center gap-3 self-end sm:self-center">
+          <button type="button" onclick="navigateLightbox(-1)" class="px-4 py-2 rounded-full border border-white/20 hover:border-white text-xs font-mono uppercase tracking-[0.2em]">
+            Prev
+          </button>
+          <button type="button" onclick="navigateLightbox(1)" class="px-4 py-2 rounded-full border border-white/20 hover:border-white text-xs font-mono uppercase tracking-[0.2em]">
+            Next
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ========================================================================
+       INTERACTIVE SCRIPTS (BOOKSY LINK SYNC & PORTFOLIO LIGHTBOX)
+       ======================================================================== -->
+  <script>
+    // ------------------------------------------------------------------------
+    // 1. UPDATE YOUR EXACT BOOKSY URL HERE ONCE READY:
+    // ------------------------------------------------------------------------
+    const BOOKSY_URL = "https://anomalyphotography.booksy.com/a/";
+
+    // Automatically apply BOOKSY_URL to every booking button on the page
+    document.querySelectorAll("[data-booksy-link]").forEach((anchor) => {
+      anchor.setAttribute("href", BOOKSY_URL);
+      anchor.setAttribute("target", "_blank");
+      anchor.setAttribute("rel", "noopener noreferrer");
+    });
+
+    // Set dynamic copyright year
+    document.getElementById("year").textContent = new Date().getFullYear();
+
+    // ------------------------------------------------------------------------
+    // 2. PORTFOLIO LIGHTBOX DATA & CONTROLS
+    // ------------------------------------------------------------------------
+    const portfolioItems = [
+      {category:"01 / ARCHITECTURE",title:"140 Broadway, After Hours",description:"Revolving glass, a lit tree and a single number holding the frame. Lower Manhattan in black and white.",src:"img/door140-bw.jpg",alt:"140 Broadway, After Hours - Revolving glass, a lit tree and a single number holding the frame. Lower Manhattan in black and white."},
+      {category:"02 / SCULPTURE & FORM",title:"Bronze, Awake",description:"A monochrome bronze study with two points of neon. The eyes wake up and the tie glows violet.",src:"img/statue-eyes-neon-tie.jpg",alt:"Bronze, Awake - A monochrome bronze study with two points of neon. The eyes wake up and the tie glows violet."},
+      {category:"03 / STREET & COLOR",title:"Radio Row, Passing",description:"One red sign, one blue figure in motion, everything else drained to silver.",src:"img/walker-redblue.jpg",alt:"Radio Row, Passing - One red sign, one blue figure in motion, everything else drained to silver."},
+      {category:"04 / NEON & COSMIC",title:"Tower, Pulsar",description:"A Financial District facade pushed through ultraviolet and acid green until the glass hums.",src:"img/tower-pulsar.jpg",alt:"Tower, Pulsar - A Financial District facade pushed through ultraviolet and acid green until the glass hums."},
+      {category:"ARCHITECTURE",title:"Trinity, Wall Street",description:"Gothic spire at the end of a quiet canyon of stone and flags.",src:"img/trinity-bw.jpg",alt:"Trinity, Wall Street - Gothic spire at the end of a quiet canyon of stone and flags."},
+      {category:"SCULPTURE & FORM",title:"Weight of Bronze",description:"High-contrast portrait of a bronze figure in dramatic monochrome.",src:"img/statue-bw.jpg",alt:"Weight of Bronze - High-contrast portrait of a bronze figure in dramatic monochrome."},
+      {category:"STREET & COLOR",title:"Trinity, Ink Burst",description:"The spire in silver with a violet ink burst and cobalt flares.",src:"img/trinity-ink.jpg",alt:"Trinity, Ink Burst - The spire in silver with a violet ink burst and cobalt flares."},
+      {category:"NEON & COSMIC",title:"140, Gradient Bleed",description:"The revolving door dissolved into a teal-to-violet gradient.",src:"img/door140-gradient.jpg",alt:"140, Gradient Bleed - The revolving door dissolved into a teal-to-violet gradient."},
+      {category:"ARCHITECTURE",title:"Tilted Facade",description:"A steep upward angle turns a residential tower into pure geometry.",src:"img/tilted-bw.jpg",alt:"Tilted Facade - A steep upward angle turns a residential tower into pure geometry."},
+      {category:"NEON & COSMIC",title:"Radio Row, Cobalt",description:"Neon script floating in a deep blue gradient bleed.",src:"img/radiorow-gradient-bleed.jpg",alt:"Radio Row, Cobalt - Neon script floating in a deep blue gradient bleed."},
+      {category:"SCULPTURE & FORM",title:"Cutout Reveal",description:"Two circular windows of color cut into a black-and-white bronze.",src:"img/statue-cutout-reveal.jpg",alt:"Cutout Reveal - Two circular windows of color cut into a black-and-white bronze."},
+      {category:"STREET & COLOR",title:"Trinity x Radio Row",description:"Neon strips from Radio Row sliced across the Trinity vista.",src:"img/trinity-radiorow-collage.jpg",alt:"Trinity x Radio Row - Neon strips from Radio Row sliced across the Trinity vista."},
+      {category:"NEON & COSMIC",title:"140, Quasar Melt",description:"Thermal-map color melting over the revolving door.",src:"img/door140-quasar.jpg",alt:"140, Quasar Melt - Thermal-map color melting over the revolving door."},
+      {category:"NEON & COSMIC",title:"Brooklyn Bridge Platform",description:"Duotone halves in violet and fuchsia on the downtown platform.",src:"img/bridge-duotone.jpg",alt:"Brooklyn Bridge Platform - Duotone halves in violet and fuchsia on the downtown platform."},
+      {category:"NEON & COSMIC",title:"Tilted, Quasar",description:"The tilted facade rendered in heat-map neon.",src:"img/tilted-quasar.jpg",alt:"Tilted, Quasar - The tilted facade rendered in heat-map neon."},
+      {category:"NEON & COSMIC",title:"Radio Row, Glitch",description:"Horizontal signal bands tear through the neon sign.",src:"img/radiorow-glitch.jpg",alt:"Radio Row, Glitch - Horizontal signal bands tear through the neon sign."},
+      {category:"NEON & COSMIC",title:"The Cube, Portal",description:"A black cube balanced on its point, with its hole lit like a portal.",src:"img/cube-quasar.jpg",alt:"The Cube, Portal - A black cube balanced on its point, with its hole lit like a portal."},
+      {category:"NEON & COSMIC",title:"Platform, Quasar",description:"Station signage wrapped in cosmic color.",src:"img/bridge-quasar.jpg",alt:"Platform, Quasar - Station signage wrapped in cosmic color."}
+    ];
+
+    let currentIndex = 0;
+    const lightboxEl = document.getElementById("lightbox");
+    const stageEl = document.getElementById("lightbox-stage");
+    const categoryEl = document.getElementById("lightbox-category");
+    const titleEl = document.getElementById("lightbox-title");
+    const descEl = document.getElementById("lightbox-desc");
+
+    function renderLightbox() {
+      const item = portfolioItems[currentIndex];
+      categoryEl.textContent = item.category;
+      titleEl.textContent = item.title;
+      descEl.textContent = item.description;
+      stageEl.innerHTML = "";
+      const img = document.createElement("img");
+      img.src = item.src; img.alt = item.alt;
+      img.className = "max-w-full max-h-full w-auto h-auto object-contain";
+      stageEl.appendChild(img);
+    }
+
+    function openLightbox(index) {
+      currentIndex = index;
+      renderLightbox();
+      lightboxEl.classList.remove("hidden");
+      document.body.style.overflow = "hidden";
+    }
+
+    function closeLightbox() {
+      lightboxEl.classList.add("hidden");
+      document.body.style.overflow = "";
+    }
+
+    function navigateLightbox(step) {
+      currentIndex = (currentIndex + step + portfolioItems.length) % portfolioItems.length;
+      renderLightbox();
+    }
+
+    // Keyboard navigation for Lightbox
+    document.addEventListener("keydown", (e) => {
+      if (lightboxEl.classList.contains("hidden")) return;
+      if (e.key === "Escape") closeLightbox();
+      if (e.key === "ArrowRight") navigateLightbox(1);
+      if (e.key === "ArrowLeft") navigateLightbox(-1);
+    });
+  </script>
+</body>
+</html>
